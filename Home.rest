@@ -1,0 +1,4 @@
+.Astro test wiki
+================
+
+Welcome to the .Astro test wiki!
